@@ -1,0 +1,48 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Local tooling and test caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.*
+credentials.*
+*_credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary and editor files
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dataset is kept local until its publication rights are confirmed
+/student_placement_prediction_dataset_2026.csv
+
+# Unrelated used-car regression artifacts in this folder
+/decision_tree.pkl
+/linear_regression.pkl
+/random_forest.pkl
+/model_comparison.csv
+/prediction_results.csv
